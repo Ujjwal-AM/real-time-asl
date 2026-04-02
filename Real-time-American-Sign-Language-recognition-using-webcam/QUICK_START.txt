@@ -1,0 +1,47 @@
+======================================================================
+ASL RECOGNITION - QUICK START GUIDE
+======================================================================
+
+DATASET PATHS:
+----------------------------------------------------------------------
+Training Dataset:
+  C:\Users\ASUS\OneDrive\Desktop\clone\Real-time-American-Sign-Language-recognition-using-webcam\archive(2)\asl_alphabet_train\asl_alphabet_train
+
+Test Dataset:
+  C:\Users\ASUS\OneDrive\Desktop\clone\Real-time-American-Sign-Language-recognition-using-webcam\archive(2)\asl_alphabet_test\asl_alphabet_test
+
+Video Dataset:
+  C:\Users\ASUS\OneDrive\Desktop\clone\Real-time-American-Sign-Language-recognition-using-webcam\archive\videos
+
+
+TRAINING WORKFLOW:
+----------------------------------------------------------------------
+1. Verify setup:
+   python setup_and_verify.py
+
+2. Install dependencies:
+   pip install -r requirements.txt
+
+3. Train model:
+   python train_model_fixed.py
+
+4. Test model:
+   python test_model.py
+
+
+RUNNING THE APPLICATION:
+----------------------------------------------------------------------
+Terminal 1 - Backend:
+   python -m backend.main
+
+Terminal 2 - Frontend:
+   streamlit run frontend/app.py
+
+
+TROUBLESHOOTING:
+----------------------------------------------------------------------
+- If model not found: Run training first
+- If backend fails: Check port 8000 is free
+- If frontend fails: Check port 8501 is free
+- If camera fails: Close other apps using webcam
+======================================================================
